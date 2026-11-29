@@ -702,3 +702,17 @@ Neuaufnahmen in Depotliste (Quelle „Watchlist", Standing-Freigabe 17.09.2026),
 - Verizon: Kurs heute 42,29 (Eröffnung 20.11.2026 NYSE: 46,48 USD, Yahoo Finance, zweitverifiziert Finnhub; umgerechnet mit EZB-Referenzkurs 1,0990 USD/EUR vom 20.11.2026; ISIN US92343V1044, WKN 868402, NYSE-Ticker VZ; US-Telekom, 5G/Glasfaser, Dividendenrendite ~6,1 %). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
 
 Quellen-Badges der drei neuen Zeilen verlinkt (Feld `_quelle_url`): auf die audiorella-Episodenseite /164-new-episode. Keine Kaufempfehlung der Folge dokumentiert.
+
+## 29.11.2026 – weekly-video-picks (zwei neue Inhalte)
+
+1. „Aktien fürs Leben", Folge 165: „Silberarmbänder, die die Welt erobern - und die Macht von MunichRe" (25.11.2026, https://aktien-fuers-leben.blogs.audiorella.com/165-new-episode; besprochene Aktien: Münchener Rück (843002), Pandora A/S (DK0060252690), NIBE Industrier (SE0015988019)). Münchener Rück bereits auf Watchlist + Website – kein Doppel. Pandora A/S + NIBE Industrier neu.
+2. LYNX „Smart Investieren": neue Folge „Ottobock: Wie der Prothesen-Spezialist wachsen will" (23.11.2026, https://www.lynxbroker.de/boerse/podcast/smart-investieren/ottobock-wie-der-prothesen-spezialist-wachsen-will/; Gespräch mit Dr. Arne Kreitz, Finanzvorstand; ISIN DE000BCK2223, Xetra-Ticker OBCK; Erwartung Bullisch). Ottobock neu. Hinweis: Der YouTube-Link der Folge liegt hinter einem Marketing-Cookie-Consent auf lynxbroker.de und wurde nicht abgerufen – Quellen-Link der Website-Zeile ist die LYNX-Episodenseite (wie bei MBB/Nynomic).
+3. Abilitato-Blog: kein neuer Artikel seit CEWE (03.11.2026) – bereits verarbeitet (Kurzanalysen-Archiv geprüft: neuester Eintrag weiter CEWE).
+4. LYNX „Aktien mit Potenzial": keine neue Folge seit Nynomic (02.10.2026).
+
+Neuaufnahmen in Depotliste (Quelle „Watchlist", Standing-Freigabe 17.09.2026), Fundamentals n/a, 200T-Linie n/a (nicht verifizierbar):
+- Pandora A/S: Kurs heute 127,11 (Eröffnung 27.11.2026 Nasdaq Kopenhagen: 950,00 DKK, Finnhub, zweitverifiziert Saxo: Eröffnung 950,00, Hoch 958,80, Tief 938,60, Schluss 955,20; umgerechnet mit EZB-Referenzkurs 7,4737 DKK/EUR vom 27.11.2026; ISIN DK0060252690, WKN n/a (nicht verifiziert), Kopenhagen-Ticker PNDORA; Schmuck – Silberarmbänder, Anhänger, personalisierte Stücke; 52W-Tief 430,00 DKK am 17.03.2026). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+- NIBE Industrier: Kurs heute 4,05 (Eröffnung 27.11.2026 Nasdaq Stockholm: 45,37 SEK, stockanalysis.com, zweitverifiziert closelook.net: Eröffnung 45,37, Hoch 45,96, Tief 45,37, Schluss 45,71; umgerechnet mit EZB-Referenzkurs 11,2080 SEK/EUR vom 27.11.2026; ISIN SE0015988019, WKN n/a (nicht verifiziert), Stockholm-Ticker NIBE B; schwedischer Hersteller für Energiewende/Elektrifizierung/Energieeffizienz/Gebäudetechnik, Aktie stark unter Druck). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+- Ottobock: Kurs heute 39,85 (Eröffnung 27.11.2026 Xetra: 39,85 EUR, Finnhub OBCK.DE: Eröffnung 39,85, Hoch 39,95, Tief 38,20, Schluss 38,80; ISIN DE000BCK2223, Xetra-Ticker OBCK; Prothesen/Orthesen, Human Bionics, Börsengang Herbst 2025, SDAX; 52W-Tief 37,50 EUR am 18.11.2026). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+
+Quellen-Badges der drei neuen Zeilen verlinkt (Feld `_quelle_url`): Pandora + NIBE auf die audiorella-Episodenseite /165-new-episode, Ottobock auf die LYNX-Episodenseite. Keine Kaufempfehlung der Folgen dokumentiert.
