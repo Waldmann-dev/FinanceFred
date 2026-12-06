@@ -716,3 +716,17 @@ Neuaufnahmen in Depotliste (Quelle „Watchlist", Standing-Freigabe 17.09.2026),
 - Ottobock: Kurs heute 39,85 (Eröffnung 27.11.2026 Xetra: 39,85 EUR, Finnhub OBCK.DE: Eröffnung 39,85, Hoch 39,95, Tief 38,20, Schluss 38,80; ISIN DE000BCK2223, Xetra-Ticker OBCK; Prothesen/Orthesen, Human Bionics, Börsengang Herbst 2025, SDAX; 52W-Tief 37,50 EUR am 18.11.2026). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
 
 Quellen-Badges der drei neuen Zeilen verlinkt (Feld `_quelle_url`): Pandora + NIBE auf die audiorella-Episodenseite /165-new-episode, Ottobock auf die LYNX-Episodenseite. Keine Kaufempfehlung der Folgen dokumentiert.
+
+## 06.12.2026 – weekly-video-picks (ein neuer Inhalt)
+
+1. „Aktien fürs Leben", Folge 166: „Ein Weltmarktführer auf Zukunftsmission - und ein Software-Pionier aus München" (02.12.2026, https://aktien-fuers-leben.blogs.audiorella.com/166-new-episode; besprochene Aktien: Cummins Inc. (US2310211063), Nemetschek SE (DE0006452907), Croda International (ISIN n/a – nicht verifiziert)). Alle drei neu.
+2. Abilitato-Blog: kein neuer Artikel seit CEWE (03.11.2026) – bereits verarbeitet.
+3. LYNX „Smart Investieren": keine neue Folge seit Ottobock (23.11.2026) – bereits verarbeitet.
+4. LYNX „Aktien mit Potenzial": keine neue Folge seit Nynomic (02.10.2026).
+
+Neuaufnahmen in Depotliste (Quelle „Watchlist", Standing-Freigabe 17.09.2026), Fundamentals n/a, 200T-Linie n/a (nicht verifizierbar):
+- Cummins Inc.: Kurs heute 416,42 (Eröffnung 04.12.2026 NYSE: 449,78 USD, Finnhub-Tageskerze, zweitverifiziert stockanalysis.com: Eröffnung 449,78, Hoch 450,39, Tief 442,51, Schluss 444,05; umgerechnet mit EZB-Referenzkurs 1,0801 USD/EUR vom 04.12.2026; ISIN US2310211063, NYSE-Ticker CMI; US-Hersteller von Motoren, Antriebssystemen und Energietechnik, Weltmarktführer; Herausforderung: Übergang von Verbrennungsmotoren zu Batterie-/Wasserstofftechnik). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+- Nemetschek SE: Kurs heute 54,20 (Eröffnung 04.12.2026 Xetra: 54,20 EUR, AnalystBro ETR:NEM, zweitverifiziert ad-hoc-news: Xetra-Schluss 04.12.2026 55,30 EUR; ISIN DE0006452907, Xetra-Ticker NEM; Münchner Software für Architekten/Ingenieure/Bau (Allplan, Graphisoft, Maxon), hohe Margen, wiederkehrende Umsätze). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+- Croda International: Kurs heute 48,60 (Eröffnung 04.12.2026 London Stock Exchange: 4.054,00 GBX = 40,54 GBP, stockanalysis.com, zweitverifiziert stockinvest.us/stockomendation.com: Eröffnung 4.054,00, Hoch 4.056,00, Tief 4.009,00, Schluss 4.021,00; umgerechnet mit EZB-Referenzkurs 0,83413 GBP/EUR vom 04.12.2026; ISIN n/a (nicht verifiziert – Quellen widersprechen sich: GB00BJFFLV09 vs. GB0002343159), LSE-Ticker CRDA; britische Spezialchemie für Hautpflege, Pharma-Wirkstoffe, Impfstofftechnologien und Agrar; schwierige Geschäftsjahre, Bewertung aktuell im Fokus). Abstand 52W-Tief n/a – Wochen-Refresh füllt.
+
+Quellen-Badges der drei neuen Zeilen verlinkt (Feld `_quelle_url`): auf die audiorella-Episodenseite /166-new-episode. Keine Kaufempfehlung der Folge dokumentiert.
